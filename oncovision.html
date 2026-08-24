@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f4f2" />
+    <meta name="description" content="OncoVision — 多智能体医疗辅助诊断平台，HansWan 的作品案例。" />
+    <title>OncoVision — HansWan 作品集</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="project-page">
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <div class="progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="./index.html">HW<span class="logo-mark">&reg;</span></a>
+      <nav class="site-nav" aria-label="页面导航">
+        <a href="#platform"><span class="nav-idx">01</span>架构</a>
+        <a href="#impact"><span class="nav-idx">02</span>价值</a>
+      </nav>
+      <a class="header-cta" href="./index.html#works">&larr; BACK TO WORKS</a>
+    </header>
+
+    <main id="top">
+      <!-- ================= PROJECT HERO ================= -->
+      <section class="hero project-hero">
+        <p class="hero-kicker reveal">[ W-01 — CASE STUDY ]</p>
+        <h1 class="hero-title">
+          <span class="reveal">ONCO</span>
+          <span class="reveal hero-outline" style="--d: 0.08s">VISION</span>
+        </h1>
+        <p class="hero-sub reveal" style="--d: 0.18s">
+          <strong>Multi-Agents Medical Diagnosis Platform</strong> ——
+          多智能体医疗辅助诊断平台。以串行流水线（Sequential Pipeline）架构串联影像科、病理科、
+          神经科与肿瘤内科的多学科智能体，专注脑膜瘤精准辅助诊断。
+        </p>
+        <div class="cta-row reveal" style="--d: 0.28s">
+          <a class="btn btn-solid" href="https://www.oncovision.io" target="_blank" rel="noopener noreferrer">
+            VISIT WWW.ONCOVISION.IO <span class="btn-arrow">&#8599;</span>
+          </a>
+          <a class="btn btn-ghost" href="./index.html#works">&larr; 返回作品集</a>
+        </div>
+        <ul class="hero-meta reveal" style="--d: 0.38s">
+          <li>REACT</li>
+          <li>SEQUENTIAL PIPELINE</li>
+          <li>MDT MULTI-AGENT</li>
+          <li>DECISION TREE</li>
+        </ul>
+        <p class="hero-hint reveal" style="--d: 0.48s">// 移动鼠标 —— 岩石会沿距离场被排斥推开</p>
+      </section>
+
+      <!-- ================= ARCHITECTURE ================= -->
+      <section class="section" id="platform">
+        <header class="section-head reveal">
+          <span class="sec-index">[ 01 ] — ARCHITECTURE</span>
+          <h2 class="sec-title">平台架构</h2>
+        </header>
+        <ul class="feature-list">
+          <li class="skill-row reveal" style="--d: 0.04s">
+            <span class="skill-name">串行架构</span>
+            <span class="skill-desc">SEQUENTIAL PIPELINE · 每个 Agent 的输出精准传递给下一级，实现逻辑闭环</span>
+          </li>
+          <li class="skill-row reveal" style="--d: 0.1s">
+            <span class="skill-name">多 Agent 协作</span>
+            <span class="skill-desc">MDT MULTI-AGENT · 集成多个推理模型，针对复杂病情提供多维辅助分析</span>
+          </li>
+          <li class="skill-row reveal" style="--d: 0.16s">
+            <span class="skill-name">可视化决策树</span>
+            <span class="skill-desc">TRACEABLE PATHWAY · 串联推理路径，每一步诊断可解释、可追溯</span>
+          </li>
+          <li class="skill-row reveal" style="--d: 0.22s">
+            <span class="skill-name">医学影像可视化</span>
+            <span class="skill-desc">MEDICAL IMAGING · MRI/CT 解析与三维渲染，让复杂病例清晰可读</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ================= IMPACT ================= -->
+      <section class="section" id="impact">
+        <header class="section-head reveal">
+          <span class="sec-index">[ 02 ] — IMPACT</span>
+          <h2 class="sec-title">项目价值</h2>
+        </header>
+        <div class="about-grid">
+          <div class="about-bio reveal" style="--d: 0.06s">
+            <p>
+              OncoVision 将诊疗经验沉淀为可复用的 Skill 单元，融合 MDT 多学科会诊与多步深度推理，
+              实现从医学影像解析到临床决策的<strong>全链路辅助</strong>。
+            </p>
+            <p>
+              每一次交互，都是结构化、可解释、可迭代的医学智能实践——
+              让复杂病例，在多智能体的协同中，获得更清晰的方向。
+            </p>
+          </div>
+          <div class="about-bio reveal" style="--d: 0.14s">
+            <p class="about-note">// 我的角色</p>
+            <p>
+              <strong>Chief Developer</strong> —— 负责平台整体架构、多智能体推理链路与前端交互体系的设计与实现，
+              将临床需求转译为可落地的工程系统。
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; <span id="year">2026</span> HANSWAN — ONCOVISION CASE</span>
+      <a href="#top">BACK TO TOP &#8593;</a>
+    </footer>
+
+    <script type="module" src="/src/oncovision.js"></script>
+  </body>
+</html>
